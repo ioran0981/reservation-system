@@ -1,0 +1,11 @@
+services:
+  mongo:
+    image: mongo:8.0
+    ports:
+      - "27017:27017"
+
+  redis:
+    image: redis:7.4-alpine
+    ports:
+      # host 6380, not 6379 - avoids clashing with other local projects' Redis containers
+      - "6380:6379"

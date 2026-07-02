@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\ReservationSystem.Infrastructure.Redis\ReservationSystem.Infrastructure.Redis.csproj" />
+    <ProjectReference Include="..\..\src\ReservationSystem.Infrastructure.MongoDb\ReservationSystem.Infrastructure.MongoDb.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Testcontainers.MongoDb" Version="4.12.0" />
+    <PackageReference Include="Testcontainers.Redis" Version="4.12.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

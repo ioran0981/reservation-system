@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ReservationSystem.Application.Contracts/ReservationSystem.Application.Contracts.csproj" />
+    <Project Path="src/ReservationSystem.Application/ReservationSystem.Application.csproj" />
+    <Project Path="src/ReservationSystem.Domain/ReservationSystem.Domain.csproj" />
+    <Project Path="src/ReservationSystem.Host/ReservationSystem.Host.csproj" />
+    <Project Path="src/ReservationSystem.Infrastructure.MongoDb/ReservationSystem.Infrastructure.MongoDb.csproj" />
+    <Project Path="src/ReservationSystem.Infrastructure.Redis/ReservationSystem.Infrastructure.Redis.csproj" />
+    <Project Path="src/ReservationSystem.WebApi/ReservationSystem.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/src/SharedKernel/">
+    <Project Path="src/SharedKernel/SharedKernel.Application/SharedKernel.Application.csproj" />
+    <Project Path="src/SharedKernel/SharedKernel.Domain/SharedKernel.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ReservationSystem.Application.UnitTests/ReservationSystem.Application.UnitTests.csproj" />
+    <Project Path="tests/ReservationSystem.Domain.UnitTests/ReservationSystem.Domain.UnitTests.csproj" />
+    <Project Path="tests/ReservationSystem.IntegrationTests/ReservationSystem.IntegrationTests.csproj" />
+    <Project Path="tests/TestInfrastructure.Testcontainers/TestInfrastructure.Testcontainers.csproj" />
+  </Folder>
+</Solution>
